@@ -1,0 +1,33 @@
+
+
+.buy-button {
+
+ font-family: Arial, sans-serif;
+
+ font-size: 16px;
+
+ font-weight: bold;
+
+ color: white;
+
+ background-image: linear-gradient(to right, #FF69B4, #FFA500);
+
+ border: none;
+
+ padding: 10px 20px;
+
+ border-radius: 5px;
+
+ cursor: pointer;
+
+ transition: background-image 0.5s ease;
+
+}
+
+
+
+.buy-button:hover {
+
+ background-image: linear-gradient(to right, #FFA500, #FF69B4);
+
+}
